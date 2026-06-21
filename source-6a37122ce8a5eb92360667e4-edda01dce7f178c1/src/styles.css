@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Raleway:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap');
+@import "tailwindcss" source("../");
+
+@theme {
+  --color-mayam-azul: #28374A;
+  --color-mayam-azul-light: #374F69;
+  --color-mayam-areia: #D4B99A;
+  --color-mayam-areia-light: #E8D5C4;
+  --color-mayam-tierra: #8B5E52;
+  --color-mayam-verde: #607350;
+  --color-mayam-cream: #F8F4EF;
+
+  --font-display: 'Cinzel', serif;
+  --font-body: 'Raleway', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: 'Raleway', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: #F8F4EF;
+  color: #28374A;
+}
+
+h1, h2, h3, .font-display {
+  font-family: 'Cinzel', serif;
+}
+
+code {
+  font-family: Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F8F4EF;
+}
+::-webkit-scrollbar-thumb {
+  background: #28374A;
+  border-radius: 3px;
+}
